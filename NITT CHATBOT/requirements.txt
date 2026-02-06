@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+faiss-cpu
+beautifulsoup4
+requests
+streamlit
+ollama
+sentence-transformers
